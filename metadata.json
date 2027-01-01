@@ -1,0 +1,6 @@
+{
+  "name": "Steady Study",
+  "description": "A calm blue study planner with large text, big buttons, and a study helper to keep students on track.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

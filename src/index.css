@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Outfit", system-ui, -apple-system, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+
+  --color-canvas: #f4f8fc;
+  --color-surface: #ffffff;
+  --color-surface-soft: #eaf2fa;
+  --color-line: #d4e2f0;
+  --color-line-strong: #b2cbe4;
+
+  --color-ink: #10243e;
+  --color-ink-muted: #455f7d;
+  --color-ink-quiet: #5a7491;
+
+  --color-calm: #1d5fa7;
+  --color-calm-hover: #164b86;
+  --color-calm-soft: #e6f0fa;
+  --color-calm-text: #144a85;
+
+  --color-done: #156b45;
+  --color-done-soft: #e7f4ed;
+  --color-warn: #925306;
+  --color-warn-soft: #fdf3e3;
+  --color-danger: #b42318;
+  --color-danger-soft: #fceceb;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    font-size: 16px;
+    scroll-behavior: smooth;
+    color: var(--color-ink);
+    background-color: var(--color-canvas);
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  button,
+  a,
+  input,
+  textarea,
+  select {
+    font: inherit;
+  }
+
+  :focus-visible {
+    outline: 3px solid #2b74c7;
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
